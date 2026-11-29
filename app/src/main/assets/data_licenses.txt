@@ -1,0 +1,24 @@
+Daily Chinese Word bundles three bodies of data. Nothing is fetched at runtime: the
+app has no internet permission, and this file is the only record of where the words
+and sentences came from.
+
+1. HSK word lists
+   Source: Complete HSK Vocabulary, https://github.com/drkameleon/complete-hsk-vocabulary
+   License: MIT
+   Used: which words belong to HSK levels 1-9, taken from the "new-" HSK 3.0 tags.
+
+2. Definitions and pinyin
+   Source: CC-CEDICT, https://cc-cedict.org
+   License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   Used: the English gloss and the tone-marked pinyin of every word.
+   CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+3. Example sentences
+   Source: Tatoeba, https://tatoeba.org
+   License: mostly Creative Commons Attribution 2.0 France (CC BY 2.0 FR), with some
+   sentences under CC0. Each sentence keeps its original translation.
+   CC BY 2.0 FR: https://creativecommons.org/licenses/by/2.0/fr/
+
+The app itself is for personal use and is not distributed commercially.
+Full attribution and note on transformation (traditional to simplified conversion
+of some Tatoeba sentences) is in DATA_LICENSES.md in the project repository.

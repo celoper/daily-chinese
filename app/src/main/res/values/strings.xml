@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Daily Chinese Word</string>
+    <string name="widget_name">Daily Chinese Word</string>
+    <string name="widget_description">A Mandarin word from your selected HSK levels.</string>
+
+    <string name="settings_subtitle">Your widget follows these choices.</string>
+
+    <string name="section_levels">HSK levels</string>
+    <string name="section_levels_hint">Words come from every level you tick.</string>
+    <string name="level_1">HSK 1</string>
+    <string name="level_2">HSK 2</string>
+    <string name="level_3">HSK 3</string>
+    <string name="level_4">HSK 4</string>
+    <string name="level_5">HSK 5</string>
+    <string name="level_6">HSK 6</string>
+    <string name="level_7_9">HSK 7–9</string>
+
+    <string name="section_interval">Change word every</string>
+    <string name="interval_30m">30 minutes</string>
+    <string name="interval_1h">1 hour</string>
+    <string name="interval_3h">3 hours</string>
+    <string name="interval_6h">6 hours</string>
+    <string name="interval_12h">12 hours</string>
+    <string name="interval_24h">24 hours</string>
+
+    <string name="section_content">Content</string>
+    <string name="toggle_example">Show example sentence</string>
+    <string name="toggle_example_hint">Wide widgets show the sentence beside the word, tall ones underneath, when the word has one.</string>
+
+    <string name="section_widget">Home screen</string>
+    <string name="section_widget_hint">The widget goes on in one tap, four cells wide and one row tall.</string>
+    <string name="add_widget_action">Add widget</string>
+    <string name="section_about">About</string>
+    <string name="credits">Definitions from CC-CEDICT. Example sentences from Tatoeba.</string>
+    <string name="licenses_action">Data licenses</string>
+    <string name="licenses_close">Close</string>
+    <string name="version_label">Version %1$s</string>
+
+    <string name="level_required">Keep at least one level selected.</string>
+
+    <string name="widget_empty">Select an HSK level in settings</string>
+    <string name="widget_empty_action">Open settings</string>
+    <string name="widget_level_7_9">7+</string>
+    <string name="widget_level">%1$d</string>
+    <string name="widget_level_description">HSK level %1$d</string>
+    <string name="widget_level_7_9_description">HSK levels 7 to 9</string>
+    <string name="dialog_level">HSK %1$d</string>
+    <string name="dialog_level_7_9">HSK 7–9</string>
+    <string name="dialog_next">Next word</string>
+    <string name="dialog_close">Close</string>
+    <string name="dialog_hint">Tap for another word · tap outside to close</string>
+
+    <string name="widget_preview_level">3</string>
+    <string name="widget_preview_hanzi">一切</string>
+    <string name="widget_preview_pinyin">yī qiè</string>
+    <string name="widget_preview_english">everything; every; all</string>
+    <string name="widget_preview_example_hanzi">一切都好！</string>
+    <string name="widget_preview_example_pinyin">Yī qiè dōu hǎo!</string>
+    <string name="widget_preview_example_english">All good!</string>
+</resources>

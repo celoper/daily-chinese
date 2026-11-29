@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shown by the launcher on Android 12+ in the widget picker. It mirrors what the four cell
+     widget actually draws, pinned at its default one row — the band: word column, hairline,
+     sentence column, with the level
+     badge floating in the corner and no Next button, because the card itself is the swap — so
+     the picker does not promise a different widget. The card is always the dark one and the
+     painting is behind the text, exactly as the live card draws them: a light preview here
+     would promise a widget that no longer exists. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/widget_preview_background"
+    tools:ignore="Overdraw">
+
+    <!-- The band asset, already carrying the 30% alpha the live card uses, so the picker and
+         the card cannot drift apart. It is drawn under the padding, full bleed. -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@null"
+        android:importantForAccessibility="no"
+        android:scaleType="fitXY"
+        android:src="@drawable/bg_ink_sun_band" />
+
+    <!-- Nested weights are fine in a static preview: the picker measures this once per cell
+         and never re-measures it on a data change. The two to four split is the widget's own,
+         with the 8 dp gutters folded into the hairline's margins. -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="34"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/widget_preview_hanzi"
+                android:textColor="@color/widget_preview_ink"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:text="@string/widget_preview_pinyin"
+                android:textColor="@color/widget_preview_accent"
+                android:textSize="11sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:gravity="center"
+                android:maxLines="2"
+                android:text="@string/widget_preview_english"
+                android:textColor="@color/widget_preview_muted"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="8dp"
+            android:background="@color/widget_preview_divider" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="66"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="@string/widget_preview_example_hanzi"
+                android:textColor="@color/widget_preview_ink"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="@string/widget_preview_example_pinyin"
+                android:textColor="@color/widget_preview_accent"
+                android:textSize="11sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:ellipsize="end"
+                android:maxLines="3"
+                android:text="@string/widget_preview_example_english"
+                android:textColor="@color/widget_preview_muted"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- The badge floats over the corner instead of holding a lane of its own. -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:background="@drawable/widget_preview_chip_bg"
+        android:paddingStart="8dp"
+        android:paddingTop="2dp"
+        android:paddingEnd="8dp"
+        android:paddingBottom="2dp"
+        android:text="@string/widget_preview_level"
+        android:textColor="@color/widget_preview_ink"
+        android:textSize="11sp" />
+</FrameLayout>

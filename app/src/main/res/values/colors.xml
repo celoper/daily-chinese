@@ -1,0 +1,12 @@
+<resources>
+    <color name="window_background">#FBF9F6</color>
+    <color name="ic_launcher_background">#1E1C1A</color>
+    <!-- The picker preview follows the card it mirrors, and the card is always the dark one:
+         these are DarkScheme's surface, onSurface, primary, onSurfaceVariant and containers. -->
+    <color name="widget_preview_background">#101412</color>
+    <color name="widget_preview_ink">#E2E3DF</color>
+    <color name="widget_preview_accent">#98D5BB</color>
+    <color name="widget_preview_muted">#C1C9C2</color>
+    <color name="widget_preview_chip">#344C42</color>
+    <color name="widget_preview_divider">#414944</color>
+</resources>
